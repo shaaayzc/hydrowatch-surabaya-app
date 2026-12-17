@@ -1,0 +1,66 @@
+{
+  "config": {
+    "window": 24,
+    "hidden": 64,
+    "layers": 2,
+    "dropout": 0.2,
+    "lr": 0.001
+  },
+  "n_features": 10,
+  "seq_features": [
+    "precip_log1p",
+    "temperature_2m",
+    "relative_humidity_2m",
+    "wind_speed_10m",
+    "cloud_cover",
+    "surface_pressure",
+    "hour_sin",
+    "hour_cos",
+    "doy_sin",
+    "doy_cos"
+  ],
+  "hourly_vars": [
+    "precipitation",
+    "temperature_2m",
+    "relative_humidity_2m",
+    "wind_speed_10m",
+    "cloud_cover",
+    "surface_pressure"
+  ],
+  "scaler_mean": [
+    0.11072336156223699,
+    27.657235957802122,
+    76.87059590240723,
+    9.335016903588448,
+    72.92977882774632,
+    1009.0433627958129,
+    1.0542097882044297e-05,
+    -3.9343644914277674e-05,
+    0.03809592317646635,
+    -0.05463054538570495
+  ],
+  "scaler_scale": [
+    0.3149938458691876,
+    2.463966970998098,
+    14.114037554673695,
+    5.4039080817332525,
+    36.331988635075575,
+    1.8545975945449884,
+    0.707119252433684,
+    0.7070943085462997,
+    0.7126554403457038,
+    0.6983454929287253
+  ],
+  "precip_transform": "log1p",
+  "target": "precipitation t+1 (mm)",
+  "forecast_horizon_hours": 1,
+  "location_name": "Kota Surabaya",
+  "latitude": -7.24917,
+  "longitude": 112.75083,
+  "timezone": "Asia/Jakarta",
+  "grid_cell": [
+    -7.2759223,
+    112.785774
+  ],
+  "model_type": "RainLSTM (PyTorch)"
+}
